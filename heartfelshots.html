@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heartfelt Shots - Fotografía Profesional</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f6f7;
+      color: #333;
+    }
+    header {
+      background: #f1e3e6;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header img {
+      max-width: 200px;
+    }
+    header h1 {
+      margin: 15px 0 5px;
+      font-size: 2.5em;
+      color: #b05a6f;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #555;
+    }
+    nav {
+      background: #b05a6f;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #b05a6f;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .paquetes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .paquete {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .paquete h3 {
+      color: #b05a6f;
+      margin-bottom: 10px;
+    }
+    .paquete p {
+      margin: 8px 0;
+    }
+    .precio {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #333;
+      margin-top: 15px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    footer a {
+      color: #ffcad4;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    form input, form textarea {
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    form button {
+      padding: 12px;
+      background: #b05a6f;
+      border: none;
+      color: white;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #92475c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="c:\Users\MINEDUCYT\Pictures\logo.jpgS" alt="Heartfelt Shots Logo">
+    <h1>Heartfelt Shots</h1>
+    <p>Capturamos momentos únicos para siempre</p>
+  </header>
+
+  <nav>
+    <a href="#galeria">Galería</a>
+    <a href="#paquetes">Paquetes</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="galeria">
+    <h2>Ejemplos de nuestro trabajo</h2>
+    <div class="galeria">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuh-hcmIhv2TnEEVvLfUagp8Bs2KIOx-Ggrg&s" alt="Boda">
+      <img src="https://st4.depositphotos.com/2249091/23036/i/450/depositphotos_230364266-stock-photo-kids-birthday-hats-playing-balloon.jpg" alt="Cumpleaños">
+      <img src="https://www.harteraphia.com/wp-content/uploads/elementor/thumbs/servicios-grupos-de-baile-para-eventos-4-ocjicu24hs8h3jap65gcwlqz6pmf3zf0kz8pgjmzcg.jpg" alt="Eventos">
+      <img src="https://campushermosillo.unison.mx/wp-content/uploads/2018/06/Graduaciones.jpg" alt="Graduación">
+      <img src="https://i.pinimg.com/564x/a0/9c/1e/a09c1e7e7c6e126048b5a821595f5a3b.jpg" alt="Retrato Familiar">
+      <img src="https://formainfancia.lat/wp-content/uploads/Disen%CC%83o-sin-ti%CC%81tulo-7.jpg" alt="Sesión de Bebé">
+    </div>
+  </section>
+
+  <section id="paquetes">
+    <h2>Nuestros Paquetes</h2>
+    <div class="paquetes">
+      <div class="paquete">
+        <h3>Paquete Básico</h3>
+        <p>✔ 2 horas de cobertura</p>
+        <p>✔ 50 fotos editadas</p>
+        <p>✔ Entrega digital</p>
+        <p class="precio">$150</p>
+      </div>
+      <div class="paquete">
+        <h3>Paquete Premium</h3>
+        <p>✔ 5 horas de cobertura</p>
+        <p>✔ 150 fotos editadas</p>
+        <p>✔ Álbum digital</p>
+        <p>✔ Sesión previa al evento</p>
+        <p class="precio">$350</p>
+      </div>
+      <div class="paquete">
+        <h3>Paquete Deluxe</h3>
+        <p>✔ Cobertura completa del evento</p>
+        <p>✔ 300 fotos editadas</p>
+        <p>✔ Álbum impreso</p>
+        <p>✔ Video resumen del evento</p>
+        <p class="precio">$600</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+    <p style="text-align:center; margin-top:20px;">
+      📧 Correo: <a href="mailto:contacto@heartfeltshots.com">contacto@heartfeltshots.com</a><br>
+      📱 WhatsApp: <a href="https://wa.me/50370000000" target="_blank">+503 7000-0000</a><br>
+      📸 Instagram: <a href="https://instagram.com/heartfeltshots" target="_blank">@heartfeltshots</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Heartfelt Shots - Fotografía Profesional</p>
+  </footer>
+</body>
+</html>s
